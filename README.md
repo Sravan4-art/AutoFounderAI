@@ -3,17 +3,13 @@
 An autonomous, tool-using multi-agent business operator built with Python, Groq tool calling,
 specialist agents, SQLite memory and Streamlit.
 
-## What changed
+### Key Capabilities
 
-- Replaced the fixed supervisor sequence with a bounded autonomous tool-calling loop.
-- The CEO orchestrator chooses which registered specialist/tool to call.
-- Added web research snippets and source URLs.
-- Added tool execution trace with success/error states.
-- Added an actual Python financial calculator tool.
-- Preserved the existing Streamlit tabs and report downloads.
-- Preserved the `run_business(business, budget)` interface and project-history API.
-- Added SQLite execution history.
-- Added retry handling for Groq rate limits.
+- **Autonomous Planning & Orchestration:** Dynamically selects and orders required tools based on task dependencies, loop limits, and prior agent outputs.
+- **Location-Aware Market & Competitor Research:** Resolves target location automatically or via user override and gathers live web search snippets and source URLs.
+- **Specialist Agent Suite:** Includes dedicated agents for Market Research, Competitor Analysis, SWOT Analysis, Financial Planning, Marketing Strategy, 12-Month Growth Strategy, Investor Review, Startup Comparison, Cross-Agent Collaboration Audit, and Quality Control (with automated revision retries).
+- **Financial Calculator Tool:** Computes monthly profit and break-even timelines from budget, revenue, and cost assumptions.
+- **Persistent History & PDF Export:** Saves project reports and execution traces in SQLite (`autofounder.db`) and generates formatted PDF proposals via ReportLab.
 
 ## Setup (Windows PowerShell)
 
