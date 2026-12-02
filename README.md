@@ -1,4 +1,4 @@
-# AutoFounder AI 2.0
+# AutoFounder AI 
 
 An autonomous, tool-using multi-agent business operator built with Python, Groq tool calling,
 specialist agents, SQLite memory and Streamlit.
