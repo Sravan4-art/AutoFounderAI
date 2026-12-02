@@ -1,0 +1,8 @@
+streamlit>=1.36,<2.0
+groq>=0.11,<2.0
+python-dotenv>=1.0,<2.0
+duckduckgo-search>=ddgs
+reportlab>=4.0,<5.0
+pydantic>=2.7,<3.0
+langgraph>=0.2,<2.0
+langchain-core>=0.3,<2.0
